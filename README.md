@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/muneer-hasan-0a43a8202/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://muneerhasan.com"><img src="https://img.shields.io/badge/Portfolio-10B981?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.muneerhasan.com/"><img src="https://img.shields.io/badge/Portfolio-10B981?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://pub.dev/publishers/muneerhasan.com/packages"><img src="https://img.shields.io/badge/pub.dev-0175C2?style=flat&logo=dart&logoColor=white" alt="pub.dev"></a>
   <a href="mailto:muneerhassan5544@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://wa.me/923449005529"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
@@ -28,16 +28,16 @@ I build mobile apps that handle money, AI and real-time features in production. 
 
 ## 🧭 What I work on
 
-**💳 Payments**
+**[💳 Payments](https://www.muneerhasan.com/flutter-payment-integration.html)**
 Stripe, Paymob, Moyasar, Fatora, RevenueCat and native in-app purchases, plus Coinbase and Yellow Card for crypto on/off-ramp. Server-side webhooks, idempotency, refunds and daily reconciliation, not just the checkout screen.
 
-**🤖 AI features**
+**[🤖 AI features](https://www.muneerhasan.com/flutter-ai-development.html)**
 GPT-4o vision that writes a product listing from one photo in English, Urdu and Hindi. Picture-to-speech for children with speech difficulties. Natural-language goals turned into structured plans.
 
-**📡 Streaming & real-time**
+**[📡 Streaming & real-time](https://www.muneerhasan.com/flutter-streaming-vpn.html)**
 IPTV players (Xtream/M3U, EPG, HLS), live streaming and group voice rooms with ZEGOCLOUD and Agora, a WireGuard VPN app with subscriptions.
 
-**🛠️ Backend & release**
+**[🛠️ Backend & release](https://www.muneerhasan.com/fullstack-backend-nextjs.html)**
 NestJS + PostgreSQL, Laravel, Firebase. CI/CD with GitHub Actions, crash monitoring, iOS privacy manifests and Play Store data-safety compliance.
 
 ## 📦 Open source
